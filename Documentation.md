@@ -21,10 +21,6 @@ A patient-controlled digital health passport for secure, private, interoperable,
 - 13. Key User Flows
 - 14. Repository Structure
 - 15. MVP Scope
-- 16. Security, Compliance, and Ethical Considerations
-- 17. Open-Source Contribution Readiness
-- 18. Roadmap
-- 19. Selected Technical References
 
 ## 1. Executive Summary
 
